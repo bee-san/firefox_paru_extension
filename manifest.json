@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Paruchanifier",
+  "version": "1.0.0",
+  "description": "Replaces English animal names in webpage prose with paruchan or paruchans.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "paruchanifier@local",
+      "strict_min_version": "109.0"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": [
+        "terms-mammals-birds.js",
+        "terms-vertebrates.js",
+        "terms-invertebrates-extinct.js",
+        "content.js"
+      ],
+      "run_at": "document_end",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ]
+}

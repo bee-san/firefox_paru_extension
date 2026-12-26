@@ -1,6 +1,6 @@
 # Paruchanifier
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 Paruchanifier is an always-on Firefox extension that replaces a very broad set
 of English animal names in webpage prose with **paruchan** or **paruchans**.
